@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ola</string>
+    <string name="change_text">Mudar Texto</string>
+    <string name="change_view">Mudar Tela</string>
+    <string name="hello_user">Olá Mundo, Sérgio!</string>
+    <string name="hello_world">Olá Mundo!</string>
+    <string name="second_view">Second view</string>
+    <string name="contacts">Contatos</string>
+    <string name="reset">REINICIAR</string>
+    <string name="exit">SAIR</string>
+    <string name="tv_name">NOME DE CONTATO</string>
+    <string name="tv_email">EMAIL</string>
+    <string name="tv_phone">TELEFONE</string>
+    <string name="user_name">INSERT USER NAME</string>
+</resources>
